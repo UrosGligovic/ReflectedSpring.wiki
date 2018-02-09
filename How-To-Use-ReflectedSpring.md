@@ -8,7 +8,7 @@ a) just put annotations on your method parameters (note that methods should be s
     }
     
     public static void dummyMethodB(@ParameterDesc(name = "b") String b){
-        System.out.println("bbbbb " + a);
+        System.out.println("bbbbb " + b);
         
     }
 
