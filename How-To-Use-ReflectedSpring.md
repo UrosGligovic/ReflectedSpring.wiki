@@ -17,7 +17,7 @@ b) map it and run it
  
     public static void main(String[] args) {
         
-        ApiClassHolder.mapNameToClass("DummyClass", DummyClass.class);;
+        ApiClassHolder.mapNameToClass("DummyClass", DummyClass.class);
         
         RestGenerator.restRun(apiProv);
         
