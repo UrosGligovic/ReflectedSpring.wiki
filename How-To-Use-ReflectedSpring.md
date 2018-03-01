@@ -1,19 +1,19 @@
 Making your pojo become a REST like service example:
 
-a) just put annotations on your method parameters (note that methods should be static)
+a) let's say that we have a class with following methods (note that methods should be static and public)
 
-    public static void dummyMethodA(@ParameterDesc(name = "a") String a){
+    public static void dummyMethodA(String a){
         System.out.println("aaaaa " + a);
         
     }
     
-    public static void dummyMethodB(@ParameterDesc(name = "b") String b){
+    public static void dummyMethodB(String b){
         System.out.println("bbbbb " + b);
         
     }
 
 
-b) map it and run it
+b) we can just map it and run it as a REST service
  
     public static void main(String[] args) {
         
