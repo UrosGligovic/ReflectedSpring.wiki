@@ -1,6 +1,6 @@
 Making your pojo become a REST like service example:
 
-a) let's say that we have a class with following methods (note that methods should be static and public)
+a) let's say that we have DummyClass with following methods (note that methods should be static and public)
 
     public static void dummyMethodA(String a){
         System.out.println("aaaaa " + a);
