@@ -24,5 +24,9 @@ b) we can just map it and run it as a REST service by:
         
     }
     
+Now we can access it on localhost:8080/Api/DummyClass/dummyMethodB and pass parameters with POST method as:
+{"b":"parameter value"}
+
+or with GET method like localhost:8080/Api/DummyClass/dummyMethodB?b=value
 
 NOTE: You should include -parameters compiler argument or use @ParameterDesc annotation on method parameters
