@@ -13,7 +13,7 @@ a) let's say that we have a class with following methods (note that methods shou
     }
 
 
-b) we can just map it and run it as a REST service
+b) we can just map it and run it as a REST service by:
  
     public static void main(String[] args) {
         
