@@ -25,4 +25,4 @@ b) we can just map it and run it as a REST service by:
     }
     
 
-NOTE: You should include -parameters parameter in compiler
+NOTE: You should include -parameters compiler argument or use @ParameterDesc annotation on method parameters
