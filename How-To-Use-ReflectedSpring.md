@@ -19,7 +19,7 @@ b) we can just map it and run it as a REST service by:
         
         ApiClassHolder.mapNameToClass("DummyClass", DummyClass.class);
         
-        RestGenerator.restRun(apiProv);
+        RestGenerator.restRun();
         
         
     }
