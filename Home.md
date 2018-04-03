@@ -1,4 +1,4 @@
-ReflectedSpring is a library made mostly for those who have existing Java code and would like to expose it through a REST like web service in the easiest possible way. All it takes is two lines of code:
+ReflectedSpring is a library made mostly for those who have existing Java code and would like to expose it through a REST like web service in the easiest possible way. All it takes are two lines of code:
 
 
     
