@@ -2,7 +2,7 @@ ReflectedSpring is a library made mostly for those who have existing Java code a
 
 
     
-    ApiClassHolder.mapNameToClass("DummyClass", DummyClass.class);
+    ApiClassHolder.mapNameToClass("YourClassExposed", YourClass.class);
     
     RestGenerator.restRun();
     
