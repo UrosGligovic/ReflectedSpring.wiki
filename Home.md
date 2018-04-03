@@ -1,1 +1,13 @@
-ReflectedSpring is a library made mostly for those who have existing java SE code and would like to expose it through a REST like web service in easiest possible way. All it takes is two lines like so
+ReflectedSpring is a library made mostly for those who have existing java SE code and would like to expose it through a REST like web service in easiest possible way. All it takes is two lines of code:
+
+
+    
+    ApiClassHolder.mapNameToClass("DummyClass", DummyClass.class);
+    
+    RestGenerator.restRun();
+    
+    
+Ok, it takes four if you count imports:
+
+`import com.ugligovic.reflectedspring.classprovider.ApiClassHolder;`                                                       
+`import com.ugligovic.reflectedspring.starter.RestGenerator;`
